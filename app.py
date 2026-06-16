@@ -23,9 +23,9 @@ login_manager = LoginManager(app)
 login_manager.login_view = 'login'
 
 # --- API CONFIGURATION ---
-GEO_API_KEY = "924ac66f81844ee4b0182baeac51ad96"
-OWM_API_KEY = "fd6f0ece125970c41e4f0ada55924939"
-TOMTOM_KEY = "uxCTMbuDQFElMEk1JFLVhp9ZR8QdOdrb"
+GEO_API_KEY = "Enter API key"
+OWM_API_KEY = "Enter API key"
+TOMTOM_KEY = "Enter API key"
 
 # --- DATABASE MODELS ---
 
